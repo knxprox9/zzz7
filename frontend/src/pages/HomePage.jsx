@@ -161,7 +161,7 @@ const HomePage = () => {
             {/* Text Content - Right Side */}
             <div className="col-span-1 origin-right scale-100 sm:scale-35 md:scale-55 lg:scale-75 xl:scale-100">
               <div className="text-center lg:text-right">
-                <div className="inline-block bg-yellow-100 text-yellow-800 px-5 py-2 rounded-full text-[50rem] lg:text-[2.35rem] font-black tracking-tight leading-tight lg:tracking-normal lg:leading-normal mb-6 inline-badge transform origin-top scale-y-[1.45]">
+                <div className="inline-block bg-yellow-100 text-yellow-800 px-5 py-2 rounded-full text-[100px] lg:text-[2.35rem] font-black tracking-tight leading-tight lg:tracking-normal lg:leading-normal mb-6 inline-badge transform origin-top scale-y-[1.45]">
                   المنصة الرائدة في حلول الدفع الألكتروني في اليمن
                 </div>
                 {/* مساحة بيضاء فارغة للجوال فقط */}
